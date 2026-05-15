@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dołącz do nas | Związek Polaków w Narwiku</title>
+    <meta
+      name="description"
+      content="Formularz rejestracji do Związku Polaków w Narwiku."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="pages.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-wrapper">
+        <a
+          href="index.html"
+          class="logo"
+          aria-label="Związek Polaków w Narwiku"
+        >
+          <img
+            src="assets/zwiazek_logo-removebg-preview.png"
+            alt="Logo Związku Polaków w Narwiku"
+          />
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Otwórz menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav">
+          <ul>
+            <li><a href="latest.html">Aktualności</a></li>
+            <li><a href="calendar.html">Kalendarz wydarzeń</a></li>
+            <li><a href="gallery.html">Galeria</a></li>
+            <li><a href="about.html">O Związku</a></li>
+
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+
+          <a href="join.html" class="nav-cta is-active" aria-current="page"
+            >Zapisz się</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container page-hero-grid">
+          <div>
+            <p class="section-label">Dołącz do nas</p>
+            <h1>Zostań członkiem związku</h1>
+            <p class="page-lead">
+              Wypełnij formularz. Wiadomość zostanie przygotowana do wysłania na
+              adres prezesa lub kontaktowy związku.
+            </p>
+          </div>
+          <div class="page-hero-card">
+            <p><strong>Uwaga techniczna</strong></p>
+            <p>
+              Formularz `mailto` otworzy program pocztowy użytkownika. Do
+              wysyłki bezpośrednio ze strony potrzebny będzie backend albo
+              usługa formularzy.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section form-section">
+        <div class="container form-layout">
+          <div>
+            <p class="section-label">Rejestracja</p>
+            <h2>Formularz członkowski</h2>
+            <p>
+              Podmień adres e-mail w atrybucie <code>action</code>, gdy będziesz
+              miał właściwy adres prezesa.
+            </p>
+          </div>
+
+          <form
+            class="form-card"
+            action="mailto:kontakt@zwiazeknarwik.no?subject=Zgłoszenie członkowskie - Związek Polaków w Narwiku"
+            method="post"
+            enctype="text/plain"
+          >
+            <div class="form-row">
+              <label for="full-name">Imię i nazwisko</label>
+              <input
+                id="full-name"
+                name="Imię i nazwisko"
+                type="text"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-row two-columns">
+              <div>
+                <label for="email">E-mail</label>
+                <input
+                  id="email"
+                  name="E-mail"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div>
+                <label for="phone">Telefon</label>
+                <input
+                  id="phone"
+                  name="Telefon"
+                  type="tel"
+                  autocomplete="tel"
+                />
+              </div>
+            </div>
+
+            <div class="form-row two-columns">
+              <div>
+                <label for="age">Wiek</label>
+                <input id="age" name="Wiek" type="number" min="16" required />
+              </div>
+
+              <div>
+                <label for="city">Miejscowość</label>
+                <input
+                  id="city"
+                  name="Miejscowość"
+                  type="text"
+                  autocomplete="address-level2"
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="membership-reason">Dlaczego chcesz dołączyć?</label>
+              <textarea
+                id="membership-reason"
+                name="Dlaczego chcesz dołączyć"
+                rows="5"
+              ></textarea>
+            </div>
+
+            <div class="checkbox-row">
+              <input
+                id="consent"
+                name="Zgoda na kontakt"
+                type="checkbox"
+                required
+              />
+              <label for="consent">
+                Wyrażam zgodę na kontakt w sprawie członkostwa w Związku Polaków
+                w Narwiku.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              Wyślij zgłoszenie
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrapper">
+        <p>&copy; 2026 Związek Polaków w Narwiku</p>
+
+        <ul>
+          <li><a href="calendar.html">Kalendarz</a></li>
+          <li><a href="latest.html">Aktualności</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+  <script src="js/main.js" defer></script>
+</html>

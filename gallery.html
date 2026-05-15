@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galeria | Związek Polaków w Narwiku</title>
+    <meta
+      name="description"
+      content="Galerie zdjęć z wydarzeń Związku Polaków w Narwiku."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="pages.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-wrapper">
+        <a
+          href="index.html"
+          class="logo"
+          aria-label="Związek Polaków w Narwiku"
+        >
+          <img
+            src="assets/zwiazek_logo-removebg-preview.png"
+            alt="Logo Związku Polaków w Narwiku"
+          />
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Otwórz menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav">
+          <ul>
+            <li><a href="latest.html">Aktualności</a></li>
+            <li><a href="calendar.html">Kalendarz wydarzeń</a></li>
+            <li>
+              <a href="gallery.html" class="is-active" aria-current="page"
+                >Galeria</a
+              >
+            </li>
+            <li><a href="about.html">O Związku</a></li>
+
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+
+          <a href="join.html" class="nav-cta">Zapisz się</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container page-hero-grid">
+          <div>
+            <p class="section-label">Galeria</p>
+            <h1>Zdjęcia z wydarzeń</h1>
+            <p class="page-lead">
+              Karty wydarzeń prowadzące do albumów opublikowanych na Facebooku.
+            </p>
+          </div>
+          <div class="page-hero-card">
+            <p><strong>Proste zarządzanie</strong></p>
+            <p>
+              Wystarczy podmienić link Facebooka, zdjęcie główne, datę i opis
+              wydarzenia.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section">
+        <div class="container">
+          <div class="gallery-grid">
+            <article class="gallery-card">
+              <img
+                src="assets/gallery-3maja.jpg"
+                alt="Obchody Święta Konstytucji 3 Maja"
+              />
+              <div class="gallery-content">
+                <p class="news-date">3 maja 2026</p>
+                <h2>Obchody Święta Konstytucji 3 Maja</h2>
+                <p>
+                  Zdjęcia ze spotkania polskiej społeczności i obchodów święta
+                  narodowego w Narwiku.
+                </p>
+                <a
+                  href="https://www.facebook.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                >
+                  Zobacz album na Facebooku
+                </a>
+              </div>
+            </article>
+
+            <article class="gallery-card">
+              <img
+                src="assets/gallery-spotkanie.jpg"
+                alt="Spotkanie społeczności polskiej"
+              />
+              <div class="gallery-content">
+                <p class="news-date">12 maja 2026</p>
+                <h2>Spotkanie społeczności polskiej</h2>
+                <p>
+                  Galeria zdjęć ze spotkania członków i sympatyków Związku
+                  Polaków w Narwiku.
+                </p>
+                <a
+                  href="https://www.facebook.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                >
+                  Zobacz album na Facebooku
+                </a>
+              </div>
+            </article>
+
+            <article class="gallery-card">
+              <img
+                src="assets/gallery-rodzinne.jpg"
+                alt="Wydarzenie rodzinne"
+              />
+              <div class="gallery-content">
+                <p class="news-date">20 czerwca 2026</p>
+                <h2>Wydarzenie rodzinne</h2>
+                <p>
+                  Zdjęcia ze wspólnego wydarzenia dla rodzin, dzieci oraz
+                  sympatyków polskiej kultury.
+                </p>
+                <a
+                  href="https://www.facebook.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                >
+                  Zobacz album na Facebooku
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrapper">
+        <p>&copy; 2026 Związek Polaków w Narwiku</p>
+
+        <ul>
+          <li><a href="calendar.html">Kalendarz</a></li>
+          <li><a href="latest.html">Aktualności</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+  <script src="js/main.js" defer></script>
+</html>

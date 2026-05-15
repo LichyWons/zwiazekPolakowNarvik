@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalendarz wydarzeń | Związek Polaków w Narwiku</title>
+    <meta
+      name="description"
+      content="Kalendarz nadchodzących i minionych wydarzeń Związku Polaków w Narwiku."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="pages.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-wrapper">
+        <a
+          href="index.html"
+          class="logo"
+          aria-label="Związek Polaków w Narwiku"
+        >
+          <img
+            src="assets/zwiazek_logo-removebg-preview.png"
+            alt="Logo Związku Polaków w Narwiku"
+          />
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Otwórz menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav">
+          <ul>
+            <li><a href="latest.html">Aktualności</a></li>
+            <li>
+              <a href="calendar.html" class="is-active" aria-current="page"
+                >Kalendarz wydarzeń</a
+              >
+            </li>
+            <li><a href="gallery.html">Galeria</a></li>
+            <li><a href="about.html">O Związku</a></li>
+
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+
+          <a href="join.html" class="nav-cta">Zapisz się</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container page-hero-grid">
+          <div>
+            <p class="section-label">Kalendarz</p>
+            <h1>Wydarzenia związku</h1>
+            <p class="page-lead">
+              Sprawdź nadchodzące spotkania, uroczystości i wydarzenia polskiej
+              społeczności w Narwiku.
+            </p>
+          </div>
+          <div class="page-hero-card next-event-card" id="next-event-card">
+            <p><strong>Najbliższe wydarzenie</strong></p>
+            <p>Ładowanie wydarzenia...</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section calendar-page-section">
+        <div class="container">
+          <div class="calendar-layout">
+            <div class="calendar-shell" aria-label="Kalendarz wydarzeń">
+              <div class="calendar-toolbar">
+                <button
+                  class="calendar-nav-btn"
+                  type="button"
+                  id="prevMonth"
+                  aria-label="Poprzedni miesiąc"
+                >
+                  ‹
+                </button>
+                <h2 id="calendarTitle">Kalendarz</h2>
+                <button
+                  class="calendar-nav-btn"
+                  type="button"
+                  id="nextMonth"
+                  aria-label="Następny miesiąc"
+                >
+                  ›
+                </button>
+              </div>
+
+              <div class="calendar-weekdays" aria-hidden="true">
+                <span>Pon</span>
+                <span>Wt</span>
+                <span>Śr</span>
+                <span>Czw</span>
+                <span>Pt</span>
+                <span>Sob</span>
+                <span>Nd</span>
+              </div>
+
+              <div class="calendar-grid" id="calendarGrid"></div>
+            </div>
+
+            <aside class="calendar-side">
+              <div class="info-panel">
+                <p class="section-label">Legenda</p>
+                <div class="legend-item">
+                  <span class="legend-dot legend-upcoming"></span> Nadchodzące
+                </div>
+                <div class="legend-item">
+                  <span class="legend-dot legend-past"></span> Minione
+                </div>
+                <div class="legend-item">
+                  <span class="legend-dot legend-today"></span> Dzisiaj
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted events-list-section">
+        <div class="container">
+          <div class="section-heading row-heading">
+            <div>
+              <p class="section-label">Nadchodzące</p>
+              <h2>Najbliższe wydarzenia</h2>
+            </div>
+          </div>
+
+          <div class="event-list" id="upcomingEvents"></div>
+        </div>
+      </section>
+
+      <section class="section events-list-section">
+        <div class="container">
+          <div class="section-heading row-heading">
+            <div>
+              <p class="section-label">Archiwum</p>
+              <h2>Minione wydarzenia</h2>
+            </div>
+          </div>
+
+          <div class="event-list" id="pastEvents"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrapper">
+        <p>&copy; 2026 Związek Polaków w Narwiku</p>
+
+        <ul>
+          <li><a href="calendar.html">Kalendarz</a></li>
+          <li><a href="latest.html">Aktualności</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+  <script src="js/main.js" defer></script>
+  <script src="js/calendar.js" defer></script>
+</html>
