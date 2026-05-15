@@ -163,6 +163,8 @@ ul {
 
 .hero-content {
   max-width: var(--f-610);
+  background-color: rgba(248, 247, 247, 0.8);
+  border-radius: var(--f-8);
 }
 
 .eyebrow,
@@ -263,12 +265,28 @@ h3 {
 /* Sections */
 
 .section {
-  padding: var(--f-89) 0;
+  padding: var(--f-89) 0 0;
   background: var(--color-white);
+}
+section h2 {
+  border-left: 5px solid var(--color-accent);
+  padding-left: var(--f-21);
 }
 
 .section-muted {
   background: var(--color-light);
+  padding: var(--f-89) 0;
+}
+.section-folklor {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 20px;
+}
+.section-folklor img {
+  right: 20px;
+  width: 100px;
+  object-fit: contain;
 }
 
 .cele {
@@ -376,6 +394,7 @@ h3 {
 
 .cta-section {
   background: var(--color-primary);
+  padding: var(--f-89) 0;
 }
 
 .cta-box {
@@ -515,10 +534,12 @@ h3 {
   .hero-grid {
     gap: var(--f-55);
     padding: var(--f-55) 0 var(--f-89);
+    background-image: url(assets/hero-map.png);
+    background-position: center top;
   }
 
   .hero-image {
-    order: -1;
+    display: none;
   }
 
   .hero-image img {
