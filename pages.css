@@ -1,4 +1,4 @@
-/* Additional styles for subpages: calendar, latest, gallery, join, contact */
+/* Additional styles for subpages: calendar, latest, join, contact */
 
 .main-nav a.is-active,
 .nav-cta.is-active {
@@ -39,7 +39,6 @@
 .page-hero-card,
 .info-panel,
 .form-card,
-.gallery-card,
 .latest-card,
 .event-card-simple,
 .calendar-shell {
@@ -51,7 +50,6 @@
 
 .page-hero-card {
   padding: var(--f-34);
-  border-left: var(--f-8) solid var(--color-primary);
 }
 
 .page-hero-card p {
@@ -305,38 +303,32 @@
 /* Latest */
 
 .latest-section,
-.gallery-section,
 .form-section {
   padding-bottom: var(--f-89);
 }
 
-.latest-grid,
-.gallery-grid {
+.latest-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: var(--f-21);
 }
 
-.latest-card,
-.gallery-card {
+.latest-card {
   overflow: hidden;
 }
 
-.latest-card img,
-.gallery-card img {
+.latest-card img {
   width: 100%;
   height: var(--f-233);
   object-fit: cover;
   background: var(--color-light);
 }
 
-.latest-content,
-.gallery-content {
+.latest-content {
   padding: var(--f-34);
 }
 
-.latest-content h2,
-.gallery-content h2 {
+.latest-content h2 {
   margin-bottom: var(--f-13);
   padding-left: 0;
   border-left: 0;
@@ -344,18 +336,14 @@
   letter-spacing: -0.021em;
 }
 
-.latest-content p,
-.gallery-content p {
+.latest-content p {
   margin-bottom: var(--f-21);
   color: rgba(44, 38, 38, 0.72);
   font-size: var(--f-13);
 }
 
-.gallery-card .btn {
-  width: 100%;
-  min-height: var(--f-55);
-  padding-inline: var(--f-13);
-  text-align: center;
+.latest-content p:last-child {
+  margin-bottom: 0;
 }
 
 /* Forms */
@@ -445,7 +433,6 @@
   }
 
   .latest-grid,
-  .gallery-grid,
   .event-list {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -467,7 +454,6 @@
   }
 
   .latest-grid,
-  .gallery-grid,
   .event-list,
   .two-columns {
     grid-template-columns: 1fr;
