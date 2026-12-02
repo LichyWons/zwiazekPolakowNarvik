@@ -535,8 +535,13 @@ section h2 {
   background:
     radial-gradient(
       circle at right top,
-      rgba(2, 102, 188, 0.13),
+      rgba(214, 42, 43, 0.13),
       transparent 34%
+    ),
+    radial-gradient(
+      circle at left bottom,
+      rgba(2, 102, 188, 0.21),
+      transparent 55%
     ),
     var(--color-light);
 }
@@ -1144,21 +1149,6 @@ section h2 {
   }
 }
 /* About page */
-
-.about-hero {
-  background:
-    radial-gradient(
-      circle at right top,
-      rgba(214, 42, 43, 0.13),
-      transparent 34%
-    ),
-    radial-gradient(
-      circle at left bottom,
-      rgba(2, 102, 188, 0.13),
-      transparent 34%
-    ),
-    var(--color-light);
-}
 
 .about-president-card h2 {
   margin-bottom: var(--f-13);

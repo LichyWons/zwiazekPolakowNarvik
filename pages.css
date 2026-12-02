@@ -10,13 +10,6 @@
   border: var(--f-1) solid rgba(2, 102, 188, 0.34);
 }
 
-.page-hero {
-  padding: var(--f-89) 0;
-  background:
-    radial-gradient(circle at right top, rgba(2, 102, 188, 0.13), transparent 34%),
-    var(--color-light);
-}
-
 .page-hero-grid {
   display: grid;
   grid-template-columns: 1.618fr 1fr;
