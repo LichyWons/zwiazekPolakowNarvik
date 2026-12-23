@@ -6,14 +6,14 @@ const events = [
     date: '2026-05-16',
     time: '14:00',
     title: 'Wspólne polskie grillowanie',
-    location: 'Narvik / Ørnesvika',
+    location: 'Narwik / Ørnesvika',
     description: 'Spotkanie członków i sympatyków związku.',
   },
   {
     date: '2026-06-20',
     time: '13:00',
     title: 'Rodzinne spotkanie plenerowe',
-    location: 'Narvik i okolice',
+    location: 'Narwik i okolice',
     description:
       'Wspólne wydarzenie dla rodzin, dzieci i osób zainteresowanych polską kulturą.',
   },
@@ -21,7 +21,7 @@ const events = [
     date: '2026-11-11',
     time: '18:00',
     title: 'Święto Niepodległości',
-    location: 'Narvik',
+    location: 'Narwik',
     description:
       'Uroczyste spotkanie z okazji Narodowego Święta Niepodległości.',
   },
@@ -29,7 +29,7 @@ const events = [
     date: '2026-05-03',
     time: '15:00',
     title: 'Obchody Święta Konstytucji 3 Maja',
-    location: 'Narvik',
+    location: 'Narwik',
     description:
       'Spotkanie polskiej społeczności związane z obchodami święta narodowego.',
   },
@@ -37,7 +37,7 @@ const events = [
     date: '2026-04-12',
     time: '16:00',
     title: 'Spotkanie organizacyjne',
-    location: 'Narvik',
+    location: 'Narwik',
     description: 'Rozmowa o planie działań związku i sprawach członkowskich.',
   },
 ];

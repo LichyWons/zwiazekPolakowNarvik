@@ -130,7 +130,7 @@ textarea {
   color: var(--color-white);
 }
 
-.nav-cta:hover {
+.main-nav .nav-cta:hover {
   color: var(--color-white);
   background: #b91f20;
 }
@@ -974,6 +974,7 @@ section h2 {
     transform: translateY(-144%);
     opacity: 0;
     pointer-events: none;
+    visibility: hidden;
     transition: 0.233s ease;
   }
 
@@ -981,6 +982,7 @@ section h2 {
     transform: translateY(0);
     opacity: 1;
     pointer-events: auto;
+    visibility: visible;
   }
 
   .main-nav ul {
@@ -1015,7 +1017,7 @@ section h2 {
   .hero-grid {
     gap: var(--f-55);
     padding: var(--f-55) 0 var(--f-89);
-    background-image: url('assets/hero-map.png');
+    background-image: url('assets/hero-map.webp');
     background-position: center top;
   }
 
@@ -1062,6 +1064,12 @@ section h2 {
 }
 
 @media (max-width: 610px) {
+  /* 16px: iPhone nie przybliża strony po kliknięciu w pole */
+  .form-row input,
+  .form-row textarea {
+    font-size: 16px;
+  }
+
   .container {
     width: min(100% - var(--f-21), var(--container));
   }
