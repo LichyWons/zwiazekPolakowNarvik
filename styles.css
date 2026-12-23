@@ -1436,8 +1436,10 @@ section h2 {
   font-size: 16px;
 }
 
-/* Niebieska ramka kart wydarzeń */
+/* Niebieska ramka kart wydarzeń i aktualności */
 
+article.news-card,
+article.latest-card,
 .event-list .event-card-simple,
 .event-list .empty-message {
   border: var(--f-2) solid var(--color-primary);
