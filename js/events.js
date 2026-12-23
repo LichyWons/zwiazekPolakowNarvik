@@ -9,4 +9,13 @@
 //   description: 'Krótki opis.',
 // },
 
-const events = [];
+const events = [
+  {
+    date: '2026-12-06',
+    time: '14:30',
+    title: 'Mikołajki',
+    location: 'Narvik videregående skole',
+    description:
+      'Poczęstunek, zabawy, warsztat ozdób choinkowych oraz wizyta Świętego Mikołaja z prezentami dla dzieci.',
+  },
+];
