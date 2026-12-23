@@ -12,6 +12,9 @@
     <meta property="og:locale" content="pl_PL" />
     <meta property="og:title" content="Dołącz do nas | Związek Polaków w Narwiku" />
     <meta property="og:description" content="Formularz rejestracji do Związku Polaków w Narwiku." />
+    <meta property="og:url" content="https://zwiazekpolakowwnarwiku.no/join.html" />
+    <meta property="og:image" content="https://zwiazekpolakowwnarwiku.no/assets/og.png" />
+    <link rel="canonical" href="https://zwiazekpolakowwnarwiku.no/join.html" />
     <link rel="icon" type="image/png" href="assets/favicon.png" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="pages.css" />
@@ -67,16 +70,15 @@
             <p class="section-label">Dołącz do nas</p>
             <h1>Zostań członkiem związku</h1>
             <p class="page-lead">
-              Wypełnij formularz. Wiadomość zostanie przygotowana do wysłania na
-              adres prezesa lub kontaktowy związku.
+              Wypełnij formularz, a zgłoszenie trafi do związku.
             </p>
           </div>
           <div class="page-hero-card">
-            <p><strong>Uwaga techniczna</strong></p>
+            <p><strong>Kto może dołączyć?</strong></p>
             <p>
-              Formularz `mailto` otworzy program pocztowy użytkownika. Do
-              wysyłki bezpośrednio ze strony potrzebny będzie backend albo
-              usługa formularzy.
+              Każda osoba powyżej 16. roku życia, która jest polskiego
+              pochodzenia lub interesuje się polską kulturą, historią i
+              językiem.
             </p>
           </div>
         </div>
@@ -88,22 +90,30 @@
             <p class="section-label">Rejestracja</p>
             <h2>Formularz członkowski</h2>
             <p>
-              Podmień adres e-mail w atrybucie <code>action</code>, gdy będziesz
-              miał właściwy adres prezesa.
+              Po otrzymaniu zgłoszenia skontaktujemy się z Tobą w sprawie
+              członkostwa.
             </p>
           </div>
 
           <form
             class="form-card"
-            action="mailto:kontakt@zwiazeknarwik.no?subject=Zgłoszenie członkowskie - Związek Polaków w Narwiku"
-            method="post"
-            enctype="text/plain"
+            name="czlonkostwo"
+            method="POST"
+            action="/dziekujemy.html"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
           >
+            <input type="hidden" name="form-name" value="czlonkostwo" />
+            <input type="hidden" name="subject" value="Zgłoszenie członkowskie ze strony związku" />
+            <p hidden>
+              <label>Nie wypełniaj tego pola: <input name="bot-field" /></label>
+            </p>
+
             <div class="form-row">
               <label for="full-name">Imię i nazwisko</label>
               <input
                 id="full-name"
-                name="Imię i nazwisko"
+                name="imie-i-nazwisko"
                 type="text"
                 autocomplete="name"
                 required
@@ -115,7 +125,7 @@
                 <label for="email">E-mail</label>
                 <input
                   id="email"
-                  name="E-mail"
+                  name="email"
                   type="email"
                   autocomplete="email"
                   required
@@ -123,10 +133,10 @@
               </div>
 
               <div>
-                <label for="phone">Telefon</label>
+                <label for="phone">Telefon (opcjonalnie)</label>
                 <input
                   id="phone"
-                  name="Telefon"
+                  name="telefon"
                   type="tel"
                   autocomplete="tel"
                 />
@@ -136,14 +146,14 @@
             <div class="form-row two-columns">
               <div>
                 <label for="age">Wiek</label>
-                <input id="age" name="Wiek" type="number" min="16" required />
+                <input id="age" name="wiek" type="number" min="16" required />
               </div>
 
               <div>
                 <label for="city">Miejscowość</label>
                 <input
                   id="city"
-                  name="Miejscowość"
+                  name="miejscowosc"
                   type="text"
                   autocomplete="address-level2"
                 />
@@ -154,7 +164,7 @@
               <label for="membership-reason">Dlaczego chcesz dołączyć?</label>
               <textarea
                 id="membership-reason"
-                name="Dlaczego chcesz dołączyć"
+                name="dlaczego"
                 rows="5"
               ></textarea>
             </div>
@@ -162,7 +172,7 @@
             <div class="checkbox-row">
               <input
                 id="consent"
-                name="Zgoda na kontakt"
+                name="zgoda"
                 type="checkbox"
                 required
               />
@@ -171,6 +181,11 @@
                 w Narwiku.
               </label>
             </div>
+
+            <p class="form-note">
+              Dane wykorzystamy tylko do obsługi zgłoszenia. Szczegóły:
+              <a href="prywatnosc.html" class="text-link">Prywatność</a>.
+            </p>
 
             <button type="submit" class="btn btn-primary">
               Wyślij zgłoszenie
@@ -197,6 +212,10 @@
           <li><a href="calendar.html">Kalendarz</a></li>
           <li><a href="about.html">O związku</a></li>
           <li><a href="kontakt.html">Kontakt</a></li>
+          <li>
+            <a href="https://www.facebook.com/ZwiazekPolakowNarwik/" target="_blank" rel="noopener">Facebook</a>
+          </li>
+          <li><a href="prywatnosc.html">Prywatność</a></li>
         </ul>
       </div>
     </footer>

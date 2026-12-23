@@ -12,6 +12,9 @@
     <meta property="og:locale" content="pl_PL" />
     <meta property="og:title" content="Kontakt | Związek Polaków w Narwiku" />
     <meta property="og:description" content="Kontakt ze Związkiem Polaków w Narwiku." />
+    <meta property="og:url" content="https://zwiazekpolakowwnarwiku.no/kontakt.html" />
+    <meta property="og:image" content="https://zwiazekpolakowwnarwiku.no/assets/og.png" />
+    <link rel="canonical" href="https://zwiazekpolakowwnarwiku.no/kontakt.html" />
     <link rel="icon" type="image/png" href="assets/favicon.png" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="pages.css" />
@@ -75,9 +78,9 @@
           </div>
           <div class="page-hero-card">
             <p><strong>Związek Polaków w Narwiku</strong></p>
-            <p><strong>E-mail:</strong> kontakt@zwiazeknarwik.no</p>
+            <p><strong>E-mail:</strong> <a href="mailto:polacywnarwiku@gmail.com" class="text-link">polacywnarwiku@gmail.com</a></p>
             <p><strong>Obszar działania:</strong> Narwik i okolice</p>
-            <p><strong>Facebook:</strong> Związek Polaków w Narwiku</p>
+            <p><strong>Facebook:</strong> <a href="https://www.facebook.com/ZwiazekPolakowNarwik/" class="text-link" target="_blank" rel="noopener">Związek Polaków w Narwiku</a></p>
           </div>
         </div>
       </section>
@@ -88,22 +91,29 @@
             <p class="section-label">Wiadomość</p>
             <h2>Formularz kontaktowy</h2>
             <p>
-              Podmień adres e-mail w atrybucie <code>action</code>, gdy będziesz
-              miał właściwy adres prezesa.
+              Wypełnij formularz, a odpowiemy na podany adres e-mail.
             </p>
           </div>
 
           <form
             class="form-card"
-            action="mailto:kontakt@zwiazeknarwik.no?subject=Wiadomość ze strony - Związek Polaków w Narwiku"
-            method="post"
-            enctype="text/plain"
+            name="kontakt"
+            method="POST"
+            action="/dziekujemy.html"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
           >
+            <input type="hidden" name="form-name" value="kontakt" />
+            <input type="hidden" name="subject" value="Wiadomość ze strony Związku Polaków w Narwiku" />
+            <p hidden>
+              <label>Nie wypełniaj tego pola: <input name="bot-field" /></label>
+            </p>
+
             <div class="form-row">
               <label for="name">Imię i nazwisko</label>
               <input
                 id="name"
-                name="Imię i nazwisko"
+                name="imie-i-nazwisko"
                 type="text"
                 autocomplete="name"
                 required
@@ -115,7 +125,7 @@
                 <label for="email">E-mail</label>
                 <input
                   id="email"
-                  name="E-mail"
+                  name="email"
                   type="email"
                   autocomplete="email"
                   required
@@ -123,10 +133,10 @@
               </div>
 
               <div>
-                <label for="phone">Telefon</label>
+                <label for="phone">Telefon (opcjonalnie)</label>
                 <input
                   id="phone"
-                  name="Telefon"
+                  name="telefon"
                   type="tel"
                   autocomplete="tel"
                 />
@@ -135,14 +145,14 @@
 
             <div class="form-row">
               <label for="topic">Temat</label>
-              <input id="topic" name="Temat" type="text" required />
+              <input id="topic" name="temat" type="text" required />
             </div>
 
             <div class="form-row">
               <label for="message">Wiadomość</label>
               <textarea
                 id="message"
-                name="Wiadomość"
+                name="wiadomosc"
                 rows="7"
                 required
               ></textarea>
@@ -151,7 +161,7 @@
             <div class="checkbox-row">
               <input
                 id="consent"
-                name="Zgoda na kontakt"
+                name="zgoda"
                 type="checkbox"
                 required
               />
@@ -159,6 +169,11 @@
                 Wyrażam zgodę na kontakt zwrotny w sprawie wysłanej wiadomości.
               </label>
             </div>
+
+            <p class="form-note">
+              Dane wykorzystamy tylko do obsługi zgłoszenia. Szczegóły:
+              <a href="prywatnosc.html" class="text-link">Prywatność</a>.
+            </p>
 
             <button type="submit" class="btn btn-primary">
               Wyślij wiadomość
@@ -185,6 +200,10 @@
           <li><a href="calendar.html">Kalendarz</a></li>
           <li><a href="about.html">O związku</a></li>
           <li><a href="kontakt.html">Kontakt</a></li>
+          <li>
+            <a href="https://www.facebook.com/ZwiazekPolakowNarwik/" target="_blank" rel="noopener">Facebook</a>
+          </li>
+          <li><a href="prywatnosc.html">Prywatność</a></li>
         </ul>
       </div>
     </footer>

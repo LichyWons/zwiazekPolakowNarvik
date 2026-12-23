@@ -12,9 +12,14 @@
     <meta property="og:locale" content="pl_PL" />
     <meta property="og:title" content="Związek Polaków w Narwiku" />
     <meta property="og:description" content="Związek Polaków w Narwiku zrzesza Polaków i osoby zainteresowane polską kulturą, historią i językiem w Narwiku i okolicach." />
+    <meta property="og:url" content="https://zwiazekpolakowwnarwiku.no/" />
+    <meta property="og:image" content="https://zwiazekpolakowwnarwiku.no/assets/og.png" />
+    <link rel="canonical" href="https://zwiazekpolakowwnarwiku.no/" />
     <link rel="icon" type="image/png" href="assets/favicon.png" />
     <link rel="stylesheet" href="styles.css" />
     <script src="js/main.js" defer></script>
+    <script src="js/events.js" defer></script>
+    <script src="js/home-events.js" defer></script>
   </head>
 
   <body>
@@ -233,33 +238,11 @@
             <a href="latest.html" class="text-link">Wszystkie aktualności</a>
           </div>
 
-          <div class="news-grid">
-            <article class="news-card">
-              <p class="news-date">12 maja 2026</p>
-              <h3>Spotkanie społeczności polskiej</h3>
-              <p>
-                Zapraszamy na najbliższe spotkanie członków i sympatyków
-                związku.
-              </p>
-              <a href="latest.html">Czytaj więcej</a>
-            </article>
-
-            <article class="news-card">
-              <p class="news-date">3 maja 2026</p>
-              <h3>Obchody święta Konstytucji 3 Maja</h3>
-              <p>Relacja z uroczystości oraz wspólnego spotkania w Narwiku.</p>
-              <a href="latest.html">Czytaj więcej</a>
-            </article>
-
-            <article class="news-card">
-              <p class="news-date">20 kwietnia 2026</p>
-              <h3>Informacja dla członków związku</h3>
-              <p>
-                Komunikat dotyczący spraw organizacyjnych i planowanych działań.
-              </p>
-              <a href="latest.html">Czytaj więcej</a>
-            </article>
-          </div>
+          <p class="empty-message">
+            Pierwsze aktualności pojawią się wkrótce. Zajrzyj też na nasz
+            profil na Facebooku:
+            <a href="https://www.facebook.com/ZwiazekPolakowNarwik/" class="text-link" target="_blank" rel="noopener">Związek Polaków w Narwiku</a>
+          </p>
         </div>
       </section>
 
@@ -274,38 +257,8 @@
             <a href="calendar.html" class="text-link">Otwórz kalendarz</a>
           </div>
 
-          <div class="cards-grid">
-            <article class="card">
-              <h3>Kalendarz wydarzeń</h3>
-              <p>
-                Sprawdź aktualne spotkania, uroczystości i wydarzenia
-                organizowane przez Związek Polaków w Narwiku.
-              </p>
-            </article>
-
-            <article class="card">
-              <h3>Aktualizacja automatyczna</h3>
-              <p>
-                Wydarzenia po upływie daty będą automatycznie oznaczane jako
-                minione na stronie kalendarza.
-              </p>
-            </article>
-
-            <article class="card">
-              <h3>Galerie po wydarzeniach</h3>
-              <p>
-                Po zakończonych wydarzeniach można dodać link do galerii zdjęć
-                opublikowanej na Facebooku.
-              </p>
-            </article>
-
-            <article class="card">
-              <h3>Informacje praktyczne</h3>
-              <p>
-                Każde wydarzenie może zawierać datę, godzinę, miejsce, tytuł i
-                krótki opis dla uczestników.
-              </p>
-            </article>
+          <div class="event-list" id="homeEvents">
+            <p class="empty-message">Brak nadchodzących wydarzeń.</p>
           </div>
         </div>
       </section>
@@ -338,9 +291,9 @@
           </div>
 
           <div class="contact-card">
-            <p><strong>E-mail:</strong> kontakt@zwiazeknarwik.no</p>
+            <p><strong>E-mail:</strong> <a href="mailto:polacywnarwiku@gmail.com" class="text-link">polacywnarwiku@gmail.com</a></p>
             <p><strong>Obszar działania:</strong> Narwik i okolice</p>
-            <p><strong>Facebook:</strong> Związek Polaków w Narwiku</p>
+            <p><strong>Facebook:</strong> <a href="https://www.facebook.com/ZwiazekPolakowNarwik/" class="text-link" target="_blank" rel="noopener">Związek Polaków w Narwiku</a></p>
             <p>
               <a href="kontakt.html" class="text-link">Przejdź do formularza</a>
             </p>
@@ -366,6 +319,10 @@
           <li><a href="calendar.html">Kalendarz</a></li>
           <li><a href="about.html">O związku</a></li>
           <li><a href="kontakt.html">Kontakt</a></li>
+          <li>
+            <a href="https://www.facebook.com/ZwiazekPolakowNarwik/" target="_blank" rel="noopener">Facebook</a>
+          </li>
+          <li><a href="prywatnosc.html">Prywatność</a></li>
         </ul>
       </div>
     </footer>

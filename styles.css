@@ -1133,13 +1133,41 @@ section h2 {
     flex-direction: column;
   }
 
-  .calendar-shell {
-    overflow-x: auto;
-  }
-
+  /* Cały tydzień na ekranie; wydarzenia jako kropki, opisy są na liście niżej */
   .calendar-weekdays,
   .calendar-grid {
-    min-width: 610px;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+
+  .calendar-weekdays span {
+    padding-inline: 0;
+  }
+
+  .calendar-day,
+  .calendar-empty-day {
+    min-height: var(--f-55);
+    padding: var(--f-5) 0;
+    text-align: center;
+  }
+
+  .calendar-date {
+    margin-bottom: 0;
+  }
+
+  .calendar-event {
+    width: var(--f-8);
+    height: var(--f-8);
+    margin: var(--f-3) auto 0;
+    padding: 0;
+    border-radius: 50%;
+    background: var(--color-primary);
+    overflow: hidden;
+    text-indent: 100%;
+    white-space: nowrap;
+  }
+
+  .calendar-event.is-past {
+    background: rgba(44, 38, 38, 0.34);
   }
 
   .event-card-simple {
@@ -1318,4 +1346,38 @@ section h2 {
 .next-event-date {
   color: var(--color-accent);
   font-weight: 800;
+}
+
+/* Prywatność i podziękowanie */
+
+.prose > * {
+  max-width: var(--f-610);
+}
+
+.prose h2 {
+  margin-top: var(--f-55);
+  font-size: var(--f-34);
+}
+
+.prose h2:first-child {
+  margin-top: 0;
+}
+
+.prose p {
+  margin-bottom: var(--f-13);
+  font-size: 16px;
+}
+
+.prose .text-link {
+  font-size: inherit;
+}
+
+.form-note {
+  color: rgba(44, 38, 38, 0.72);
+  font-size: var(--f-13);
+}
+
+.contact-card p,
+.contact-card .text-link {
+  font-size: 16px;
 }
