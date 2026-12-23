@@ -886,7 +886,10 @@ section h2 {
 
 .latest-card.is-featured img {
   height: auto;
-  aspect-ratio: 1;
+}
+
+.latest-card + .latest-card.is-featured {
+  margin-top: var(--f-34);
 }
 
 /* Aktualność bez zdjęcia */
