@@ -889,6 +889,16 @@ section h2 {
   aspect-ratio: 1;
 }
 
+/* Aktualność bez zdjęcia */
+.latest-card.is-text {
+  margin-top: var(--f-34);
+  scroll-margin-top: var(--f-144);
+}
+
+.latest-card.is-text p {
+  max-width: var(--f-610);
+}
+
 .latest-content h3 {
   margin-bottom: var(--f-13);
   font-size: var(--f-21);
