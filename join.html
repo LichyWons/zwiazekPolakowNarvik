@@ -147,15 +147,15 @@
 
             <div class="form-row two-columns">
               <div>
-                <label for="birth-date">Data urodzenia (ddmmrrrr)</label>
+                <label for="birth-date">Data urodzenia (dd.mm.rrrr)</label>
                 <input
                   id="birth-date"
                   name="data-urodzenia"
                   type="text"
                   inputmode="numeric"
                   autocomplete="off"
-                  placeholder="np. 24031985"
-                  pattern="[0-9]{8}"
+                  placeholder="np. 24.03.1985"
+                  pattern="[0-9]{2}\.[0-9]{2}\.[0-9]{4}"
                   aria-describedby="birth-date-error"
                   required
                 />

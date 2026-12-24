@@ -1,4 +1,4 @@
-// Formularz zapisu: data urodzenia (ddmmrrrr) i minimalny wiek
+// Formularz zapisu: data urodzenia (dd.mm.rrrr) i minimalny wiek
 const MIN_AGE = 16;
 const birthInput = document.querySelector('#birth-date');
 const birthError = document.querySelector('#birth-date-error');
@@ -6,13 +6,11 @@ const birthError = document.querySelector('#birth-date-error');
 function getBirthDateError(value) {
   if (!value) return 'Podaj datę urodzenia.';
 
-  if (!/^\d{8}$/.test(value)) {
-    return 'Wpisz datę jako 8 cyfr: ddmmrrrr, np. 24031985.';
+  if (!/^\d{2}\.\d{2}\.\d{4}$/.test(value)) {
+    return 'Wpisz pełną datę: dd.mm.rrrr, np. 24.03.1985.';
   }
 
-  const day = Number(value.slice(0, 2));
-  const month = Number(value.slice(2, 4));
-  const year = Number(value.slice(4));
+  const [day, month, year] = value.split('.').map(Number);
   const birthDate = new Date(year, month - 1, day);
 
   const isRealDate =
@@ -42,19 +40,47 @@ function showBirthDateError(message) {
   birthInput.setAttribute('aria-invalid', message ? 'true' : 'false');
 }
 
+// Kropki wstawiają się same; "1.2.1985" zamienia się na "01.02.1985"
+function formatBirthDate(text, padSingleDigits) {
+  const padded = padSingleDigits
+    ? text.replace(/^(\d)\D/, '0$1.').replace(/^(\d{2}\D)(\d)\D/, '$10$2.')
+    : text;
+  const digits = padded.replace(/\D/g, '').slice(0, 8);
+
+  return [digits.slice(0, 2), digits.slice(2, 4), digits.slice(4)]
+    .filter(Boolean)
+    .join('.');
+}
+
 function updateBirthDate() {
-  const digits = birthInput.value.replace(/\D/g, '').slice(0, 8);
-  if (digits !== birthInput.value) birthInput.value = digits;
+  const typed = birthInput.value;
+  const caret = birthInput.selectionStart;
+  const value = formatBirthDate(typed, caret === typed.length);
+
+  if (value !== typed) {
+    birthInput.value = value;
+
+    // Poprawka w środku daty: kursor zostaje przy tej samej cyfrze
+    if (caret < typed.length) {
+      let left = typed.slice(0, caret).replace(/\D/g, '').length;
+      let position = 0;
+      while (left > 0 && position < value.length) {
+        if (value[position] !== '.') left -= 1;
+        position += 1;
+      }
+      birthInput.setSelectionRange(position, position);
+    }
+  }
 
   // Niepusty komunikat blokuje wysłanie formularza
-  const message = getBirthDateError(digits);
+  const message = getBirthDateError(value);
   birthInput.setCustomValidity(message);
   return message;
 }
 
 birthInput.addEventListener('input', () => {
   const message = updateBirthDate();
-  showBirthDateError(birthInput.value.length === 8 ? message : '');
+  showBirthDateError(birthInput.value.length === 10 ? message : '');
 });
 
 birthInput.addEventListener('blur', () => {
