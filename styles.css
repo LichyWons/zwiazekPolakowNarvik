@@ -1436,6 +1436,11 @@ section h2 {
   font-size: 16px;
 }
 
+/* Odstęp od przyklejonego nagłówka po przejściu do formularza */
+#formularz {
+  scroll-margin-top: calc(var(--f-89) + var(--f-21));
+}
+
 .contact-card .btn {
   margin-top: var(--f-21);
 }
