@@ -19,6 +19,7 @@
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="pages.css" />
     <script src="js/main.js" defer></script>
+    <script src="js/join.js" defer></script>
   </head>
 
   <body>
@@ -146,8 +147,19 @@
 
             <div class="form-row two-columns">
               <div>
-                <label for="age">Wiek</label>
-                <input id="age" name="wiek" type="number" min="16" required />
+                <label for="birth-date">Data urodzenia (ddmmrrrr)</label>
+                <input
+                  id="birth-date"
+                  name="data-urodzenia"
+                  type="text"
+                  inputmode="numeric"
+                  autocomplete="off"
+                  placeholder="np. 24031985"
+                  pattern="[0-9]{8}"
+                  aria-describedby="birth-date-error"
+                  required
+                />
+                <p class="form-error" id="birth-date-error" role="alert" hidden></p>
               </div>
 
               <div>

@@ -1436,6 +1436,17 @@ section h2 {
   font-size: 16px;
 }
 
+.form-error {
+  margin-top: var(--f-8);
+  color: #b91f20;
+  font-size: var(--f-13);
+  font-weight: 700;
+}
+
+.form-row input[aria-invalid='true'] {
+  border-color: var(--color-accent);
+}
+
 /* Odstęp od przyklejonego nagłówka po przejściu do formularza */
 #formularz {
   scroll-margin-top: calc(var(--f-89) + var(--f-21));
